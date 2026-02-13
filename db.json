@@ -1,0 +1,16 @@
+{
+  "meus_dados": {
+    "nome": "Fabiola",
+    "idade": 17,
+    "estudante": true,
+    "endereco": {
+      "rua": "Rua sao francisco",
+      "bairro": "Centro",
+      "cep": "12345-678"
+    },
+    "escolaridade": "Ensino Médio",
+    "escola": "Escola Estadual otalipio pereira de andrade",
+    "curso": "Técnico em Informática",
+    "conclusao": 2026
+  }
+}
